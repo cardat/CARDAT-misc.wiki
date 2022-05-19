@@ -1,2 +1,0 @@
-* targets
-* sf, stars, terra
